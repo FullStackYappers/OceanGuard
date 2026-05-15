@@ -8,6 +8,7 @@ class Settings(BaseSettings):
     access_token_expire_minutes: int = 1440
     database_url: str = "sqlite+aiosqlite:///./oceanguard.db"
     aisstream_api_key: str = ""
+    firebase_api_key: str = ""
 
     class Config:
         env_file = ".env"
